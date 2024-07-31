@@ -2,7 +2,7 @@
 
 ## Translated Wiki
 
-- [FRENCH](https://github.com/Robocnop/WikiTestForCustom500/wiki/FrenchWiki)
+- [Français](https://github.com/Robocnop/WikiTestForCustom500/wiki/FrenchWiki)
 
 ## Introduction
 The **CustomSCP500** plugin is a custom item system for **SCP: Secret Laboratory** that introduces new gameplay mechanics and enhancements to the popular game. This wiki will provide an overview of the plugin's features, configuration options, and usage instructions.
