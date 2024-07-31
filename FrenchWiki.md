@@ -13,23 +13,23 @@ Le plugin **CustomSCP500** ajoute plusieurs SCP-500 au jeu, chacun avec des effe
 
 ### SCP-500T
 - Téléporte l'utilisateur soit aléatoirement, soit à l'emplacement des SCP.
-- Les emplacements de spawn peuvent être configurés dans les paramètres du plugin.
+- Les emplacements de spawn peuvent être configurés dans le fichier config.
 
 ### SCP-500R
 - Randomise l'inventaire de l'utilisateur, fournissant un mélange d'objets.
-- Les objets possibles sont définis dans la configuration du plugin.
+- Les objets possibles sont définis dans le fichier config.
 
 ### SCP-500E
 - Accorde à l'utilisateur des effets aléatoires, qui peuvent être positifs ou négatifs.
-- Les effets disponibles sont spécifiés dans les paramètres du plugin.
+- Les effets disponibles sont spécifiés dans le fichier config.
 
 ### SCP-500B
 - Change la classe de l'utilisateur en un rôle opposé.
-- Les rôles opposés sont prédifinit dans la configuration du plugin.
+- Les rôles opposés sont prédifinit dans le fichier config.
 
 ### SCP-500P
 - Fournit à l'utilisateur des objets rares et augmente sa santé.
-- Les objets rares sont définis dans les paramètres du plugin.
+- Les objets rares sont définis dans le fichier config.
 
 ## Configuration
 Le plugin **CustomSCP500** peut être configuré en utilisant le fichier `Config`. Voici quelques-unes des options disponibles :
