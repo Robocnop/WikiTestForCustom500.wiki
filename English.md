@@ -8,30 +8,30 @@
 The **CustomSCP500** plugin is a custom item system for **SCP: Secret Laboratory** that introduces new gameplay mechanics and enhancements to the popular game. This wiki will provide an overview of the plugin's features, configuration options, and usage instructions.
 
 ## Features
-The **CustomSCP500** plugin adds several new SCP-500 items to the game, each with unique effects:
+The **CustomSCP500** plugin adds new several SCP-500 items to the game, each with unique effects:
 
 ### SCP-500T
 - Teleports the user either randomly or to the location of SCPs.
-- Spawn locations can be configured in the plugin settings.
+- Spawn locations can be configured in the config file.
 
 ### SCP-500R
 - Randomizes the user's inventory, providing a mix of items.
-- Possible items are defined in the plugin configuration.
+- Possible items are defined in the config file.
 
 ### SCP-500E
 - Grants the user random effects, which can be positive or negative.
-- Available effects are specified in the plugin settings.
+- Available effects are specified in the config file.
 
 ### SCP-500B
 - Changes the user's class to an opposite role.
-- Opposite roles are mapped in the plugin configuration.
+- Opposite roles are mapped in the config file.
 
 ### SCP-500P
 - Provides the user with rare items and boosts their health.
-- Rare items are defined in the plugin settings.
+- Rare items are defined in the config file.
 
 ## Configuration
-The **CustomSCP500** plugin can be configured using the `Config` class. Here are some of the available options:
+The **CustomSCP500** plugin can be configured using the `Config` file. Here are some of the available options:
 
 - **IsEnabled**: Determines whether the plugin is enabled.
 - **Debug**: Enables or disables debug messages.
@@ -48,9 +48,9 @@ The **CustomSCP500** plugin can be configured using the `Config` class. Here are
 ## Installation
 To install the **CustomSCP500** plugin, follow these steps:
 
-1. Install the required dependencies (e.g., Exiled).
+1. Install Exiled.
 2. Place the `CustomSCP500.dll` file in your plugin directory.
-3. Configure the plugin settings in the `Config` class as needed.
+3. Configure the plugin settings in the `Config` file as needed.
 4. Start or restart your server.
 
 ## Usage
