@@ -2,7 +2,7 @@
 
 ## Wiki Traduis
 
-- [Anglais (Original)](https://github.com/Robocnop/WikiTestForCustom500/wiki/FrenchWiki)
+- [Anglais (Original)](https://github.com/Robocnop/WikiTestForCustom500/wiki/English)
 
 
 ## Introduction
