@@ -44,7 +44,7 @@ Le plugin **CustomSCP500** peut être configuré en utilisant le fichier `Config
 - **PossibleItems** : Spécifie la liste des objets possibles pour SCP-500R.
 - **PossibleEffects** : Spécifie la liste des effets possibles pour SCP-500E.
 - **RareItems** : Spécifie la liste des objets rares pour SCP-500P.
-- **OppositeClasses** : Mappe les rôles opposés pour SCP-500B.
+- **OppositeClasses** : Définit les rôles opposés pour SCP-500B.
 
 ## Installation
 Pour installer le plugin **CustomSCP500**, suivez ces étapes :
